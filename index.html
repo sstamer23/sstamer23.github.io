@@ -1,256 +1,264 @@
 <!DOCTYPE HTML>
 <!--
-	Dimension by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+    Dimension by HTML5 UP
+    html5up.net | @ajlkn
+    Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
-	<!-- 	This is the "Head" of the HTML document.
-		It contains information that isn't displayed on the actual page, but is useful
-		for the web browser when loading the page	
-	-->
-	<head>
-		<!-- This is the title of the page. It is the text that appears inside this pages tab in your web browser -->
-		<title>Sarah Stamer</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<!-- 	This links to this page's CSS, which is contained in the folder assets/css and the file main.css.
-			 If you want to edit the styling of this page, you should edit the file assets/css/main.css
-			 If you have a new CSS file you'd like to add with custom styling, you should link to it here using:
-			 <link rel="stylesheet" href="assets/css/my-new-css-file.css"/> 
-		-->
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<!-- 	In the case that the user's browser does not support JavaScript (unlikely, but possible), the page
-			will load a separate set of CSS stylings from the file assets/css/noscript.css
-			Any HTML contained inside <noscript></noscript> tags will be loaded in the event that JavaScript is not
-			available. 
-		-->
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<!-- The body is the location where your site's content will go -->
-	<body class="is-preload">
+<html lang="en">
+    <head>
+        <title>Sarah Stamer | Exoplanet Atmospheres</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Sarah Stamer, Ph.D. student at the University of New Mexico studying exoplanet atmospheres, planetary system architecture, and JWST transmission spectroscopy." />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    </head>
+    <body class="is-preload">
+        <div id="wrapper">
 
-			<!-- This "div" wraps around all of our content and just changes how things are layed out -->
-			<div id="wrapper">
+            <!-- Home -->
+            <header id="header">
+                <div class="content">
+                    <div class="inner">
+                        <h1>Sarah Stamer</h1>
+                        <img src="images/IMG_8952.jpeg" alt="Portrait of Sarah Stamer" style="width:280px; height:280px; max-width:100%; object-fit:cover;" />
+                        <p>
+                            Ph.D. Student | Exoplanet Atmospheres<br />
+                            Department of Physics &amp; Astronomy<br />
+                            University of New Mexico
+                        </p>
+                        <p>
+                            <a href="Sarah_Stamer_CV.pdf" target="_blank" rel="noopener noreferrer">Curriculum Vitae (PDF)</a>
+                        </p>
+                    </div>
+                </div>
+                <nav aria-label="Main navigation">
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#research">Research</a></li>
+                        <li><a href="#publications">Publications</a></li>
+                        <li><a href="#outreach">Outreach</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
 
-					<!-- This is where the content that appears on page load exists -->
-					<header id="header">
-						<!-- This is the main content of the front page -->
-						<div class="content">
-							<div class="inner">
-								<!-- Here is a heading where you can put your name -->
-								<h1>
-									Sarah Stamer
-								</h1>
-								<!-- 	Here is an image where you can put a picture of you. 
-									You can change the width and height attributes below to change how large
-									your image is.
+            <main id="main">
 
-									Try adding "border-radius: 50%;" to the style attribute.
-								-->
-								<img src="images/IMG_8952.jpeg" style="width:280px; height:280px; object-fit: cover;">
-								<!-- 	Here is a paragraph where you can put your position and institution, or
-									a short line about yourself.
-								-->
-								<p>
-									Ph.D. Student <br> University of New Mexico
-								</p>
-								<!-- Here is a paragraph where you can put a link to your CV --> 
-								<p>
-									<!-- Note you will want to change where this points to! -->
-									<a href="Sarah_Stamer_CV_Oct_2026.pdf" target="_blank">Curriculum Vitae</a>
-								</p>
-							</div>
-						</div>
-						<!-- This is the navigation menu -->
-						<nav>
-							<!-- This element makes an "Unordered List" -->
-							<ul>
-								<!-- This is a "List Item" -->
-								<li>
-									<!-- 	Note that this links to #about, which will move the page to wherever
-										the element with the id "about" exists.
-									-->
-									<a href="#about">About Me</a>
-								</li>
-								<li>
-									<a href="#research">Research</a>
-								</li>
-								<li>
-									<a href="#outreach">Outreach</a>
-								</li>
-								<li>
-									<a href="#contact">Contact</a>
-								</li>
-								<!-- 	You can add another button to your navigation menu by adding
-									another List Item with a link inside of it.
-								-->
-								<!-- <li>
-									<a href="images/Astronomy.jpg">My CV</a>
-								</li> -->
-							</ul>
-						</nav>
-					</header>
+                <!-- About -->
+                <article id="about">
+                    <h2 class="major">About Me</h2>
+                    <span class="image main"><img src="images/pic01.jpg" alt="" /></span>
 
-					<!-- These are the "cards" that appear when you click the buttons on the main page -->
-					<div id="main">
-						<!-- 	Here is the "About Me" card. Note it has the id "about", which the previous 
-							button links to.
-						-->
-						<article id="about">
-							<h2 class="major">About Me</h2>
-							<!-- Here is an image that you can customize for this page -->
-							<span class="image main">
-								<img src="images/pic01.jpg" alt=""/>
-							</span>
-							<!-- Here are three paragraphs where you can fill out information about yourself -->
-							<p>
-								<!-- Items contained in <b> tags are bolded! -->
-								<b>Education:</b> I'm a 3rd-year Ph.D. Student in Physics with an Astrophysics Concentration at the University of New Mexico and a Zancada Graduate Fellow. I completed my Bachelor of Science in Astronomy and Physics at the University of Arizona, with Honors in Astronomy, in May 2024. 
-							</p> 
-							<p>
-								<b>Research Interests:</b> I am conducting research on exoplanet atmospheres with JWST, and previously engaged in research in astronomy education and science literacy. See the <a href="https://sstamer23.github.io/#research">Research page</a> for more details on my past and current research!
-							</p>
-							<p>
-								<b>Hobbies and Other Interests:</b> When I'm not in classes or working on research, I enjoy playing percussion in local concert bands in Albuquerque, playing and teaching curling (yes, the Olympic sport everyone loves), and reading!
-							</p>
-						</article>
+                    <p>
+                        I am a third-year Ph.D. student in Physics with an Astrophysics Concentration and a Zancada Graduate Fellow at the University of New Mexico. I work with Dr. Diana Dragomir to characterize exoplanet atmospheres using the James Webb Space Telescope (JWST).
+                    </p>
+                    <p>
+                        My research focuses on atmospheric composition, clouds, and the connections between planetary system architecture and atmospheric properties. I use JWST transmission spectroscopy, atmospheric retrievals, and forward modeling to investigate these questions. You can learn more about my current and previous projects on my <a href="#research">research page</a>.
+                    </p>
 
-						<!-- Here is the "Research" card. -->
-						<article id="research">
-							<h2 class="major">Research</h2>
-							<span class="image main">
-								<img src="images/pic02.jpg" alt=""/>
-							</span>
-							<p>
-								<b>Publications:</b> See my ADS link <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Stamer%2C%20Sarah%22%20year%3A2020-&sort=date%20desc%2C%20bibcode%20desc&p_=0">here</a> and Google Scholar link <a href="https://scholar.google.com/citations?user=FFGsrKsAAAAJ&hl=en&oi=ao">here</a>! <br>
-						                   Selected posters and presentations are linked in my <a href="Sarah_Stamer_CV_Oct_2026.pdf" target="_blank">CV</a>!
-							</p>
-							<p>
-								<b>Atmospheric Composition of Inner Sub-Neptunes With and Without Outer Giant Companions</b><br>As part of my dissertation, I will be analyzing transmission spectra of sub-Neptunes observed with NIRISS and NIRSpec on JWST to determine if having an outer giant planet in the system with the sub-Neptune affects the atmospheric composition when compared with the atmospheres of sub-Neptunes without an outer giant planet.
-							</p>
-							<p>
-								<b>Unveiling the Links Between M-Dwarfs and Their Planets with Machine Learning</b><br>I am also exploring a secondary dissertation project using machine learning to improve and expand elemental abundance measurements of M-dwarf stars. I also intend to compile the results from this pipeline into a homogeneous abundance catalog and an analysis of whether rocky planets around M-dwarfs reflect the composition of their host stars.
-							</p>
-							<p>
-								<!-- 	A <br> tag puts in a break so that the text that follows it displays on
-									the next line.
-								-->
-								<b>Analyzing JWST Observations of the Exoplanet LTT 9779b</b><br>My pre-candidacy project at the University of New Mexico is leading the analysis of transmission spectrum data from the NIRSpec instrument on JWST to learn more about the atmosphere of this exoplanet that's part of the hot Neptune desert. This project was partially funded by a New Mexico Space Grant Graduate Research Fellowship in 2025-2026. I have a first-author paper in revision on the transmission spectrum, and was a part of three other papers on other parts of the observation.
-							</p>
-							<!--<p>
-								<b>Characterizing Post-Habitable Exoplanets with Habitable Worlds Observatory</b><br>The under-development Habitable Worlds Observatory (HWO) mission aims to directly image exoplanets. My project at the University of Arizona's Lunar and Planetary Laboratory involved developing atmospheric retrieval models to see what sorts of spectral data we would need from this mission to determine if an imaged planet is a Venus-like exoplanet. 
-							</p>
-							<p>
-								<b>Compositional Links Between Rocky Exoplanets and their Host Stars</b><br>In the Summer of 2022, I did research through a National Science Foundation Research Experience for Undergraduates at the University of New Mexico. I calculated iron-to-silicate mass fractions for stars and planets starting from stellar spectra. The trend I found between the compositions was weaker than past trends, and others now confirm this weaker trend. 
-							</p>
-							<!--<p>
-								<b>Analyzing Student Reasoning in Astrobiology MOOC Writing</b><br>This was my <a href="https://repository.arizona.edu/bitstream/handle/10150/672924/azu_etd_hr_2024_0097_sip1_m.pdf?sequence=1&isAllowed=y" target="_blank">Honors Thesis</a> in Astronomy, earning me Honors from the W.A. Franke Honors College at the University of Arizona. I compared student writing assignments with experts to determine what reasoning students tended to use. 
-							</p>
-							<p>
-								<b>Scalable Grading of Student Writing in MOOCs</b><br>Within Massive Open Online Courses, grading assignments is hard to scale, and is currently done by peers. However, peer grading is unreliable when compared to instructor grading. This project took responses from our MOOC writing assignments and compared the grades the assignments received from instructors, peers, and the grades given by Large Language Models. We expanded this work to compare the feedback that instructors, peers, and LLMs give on student responses.
-							</p>
-							<p>
-								<b>Combating Science Misinformation Online</b><br>This project was partially funded by an Arizona/NASA Space Grant Undergraduate Research Internship in 2021-2022. I read hundreds of articles on ten pseudoscience topics, classifying them as real or fake science and looking for claim-evidence pairs within these articles. We also worked on using Large Language Models to determine whether an article is real or fake science, and what topic it is part of. 
-							</p>-->
-						</article>
+                    <h3>Education</h3>
+                    <p>
+                        <strong>University of New Mexico</strong><br />
+                        Ph.D. in Physics (Astrophysics Concentration), in progress<br />
+                        M.S. in Physics (Astrophysics Concentration), 2026
+                    </p>
+                    <p>
+                        <strong>University of Arizona</strong><br />
+                        B.S. in Astronomy (with Honors) and Physics, 2024<br />
+                        Magna Cum Laude
+                    </p>
 
-						<!-- Here is the "Community" card. -->
-						<article id="outreach">
-							<h2 class="major">Outreach</h2>
-							<span class="image main">
-								<img src="images/pic03.jpg" alt=""/>
-							</span>
-							<p>
-								<b>Teaching:</b> I was a TA for the Introductory Astronomy Lab (3 semesters) and Physics of Music lecture (1 semester) at UNM. I aimed to foster an approachable and supportive classroom environment where students feel comfortable asking questions and engaging with challenging material. Evaluations from my students consistently highlighted my patience, clarity, and willingness to walk through concepts step-by-step, as well as my prompt feedback and emphasis on interactive, hands-on learning, reflecting my commitment to helping students build confidence and understanding in scientific problem-solving. For my work as a TA, I received the 2025-2026 William G. Larsen, PhD, Memorial Award for Best Teaching Assistant.
-							<p>
-								<b>Outreach:</b> At UNM, I am a Volunteer Telescope Operator for some of the Campus Observatory's Friday night open houses. I am a part of the organizing team for Astronomy on Tap-Albuquerque, focusing primarily on managing their social media. I have also judged high school and undergraduate research projects, and given outreach talks to local elementary students and at Space Center Houston during graduate school.
-							</p>
-							<p>
-								<b>Diversity, Equity, & Inclusion:</b> I've been involved in leadership roles in our Physics and Astronomy Graduate Student Association and Women in Physics, Astronomy, and Optics. I am the current Meeting Manager for WiPAO and the current GSA Co-President. 
-						</article>
+                    <h3>Outside of Research</h3>
+                    <p>
+                        I enjoy playing percussion in local concert bands in Albuquerque, playing and teaching curling (yes, the Olympic sport!), reading, and being involved in my community.
+                    </p>
+                </article>
 
-						<!-- Here is a the "Contact" card. -->
-						<article id="contact">
-							<h2 class="major">Contact</h2>
-							<p> 
-								<b>Email:</b> sstamer@unm.edu
-							</p>
-							<!--<p> 
-								<b>Address:</b> 
-							</p>
+                <!-- Research -->
+                <article id="research">
+                    <h2 class="major">Research</h2>
+                    <span class="image main"><img src="images/pic02.jpg" alt="" /></span>
 
-							<!-- 	Here are the fancy icons that link to your social media.
-								These icons are rendered using Font Awesome fonts, and you can find more icons
-								here: https://fontawesome.com/icons
-							-->
-							<ul class="icons">
-								</li>
-								<!-- The LinkedIn icon -->
-								<li>
-									<a href="https://www.linkedin.com/in/sarah-stamer/" class="icon fa-linkedin">
-										<span class="label">LinkedIn</span>
-									</a>
-								</li>
-								<!-- The Instagram icon -->
-								<li>
-									<a href="https://www.instagram.com/sci_perc/" class="icon fa-instagram">
-										<span class="label">Instagram</span>
-									</a>
-								</li>
-								<!-- The GitHub icon -->
-								<li>
-									<a href="https://github.com/sstamer23" class="icon fa-github">
-										<span class="label">GitHub</span>
-									</a>
-								</li>
-								<!-- 	We can add a new icon by searching on the Font Awesome website
-									for the correct class name and inserting it as a new list item.
+                    <h3>Atmospheric Composition of Sub-Neptunes With and Without Outer Giant Companions</h3>
+                    <p><em>Primary dissertation research</em></p>
+                    <p>
+                        How does the architecture of a planetary system influence the composition of its planets? My dissertation investigates whether inner sub-Neptunes in systems with outer giant planets have different atmospheric compositions from those without known outer giant companions.
+                    </p>
+                    <p>
+                        I am developing a consistent framework for reducing JWST/NIRISS and NIRSpec observations and performing atmospheric retrievals on a sample of sub-Neptunes. By comparing constraints on molecular abundances, atmospheric metallicity, and carbon-to-oxygen ratios, I aim to better understand how giant planets may influence the formation and evolution of inner planets.
+                    </p>
 
-									We found "envelope" here: https://fontawesome.com/icons/envelope
-								-->
-								<!-- <li>
-									<a href="#" class="icon fa-envelope">
-										<span class="label">Email</span>
-									</a>
-								</li> -->
-							</ul>
-						</article>
-					</div>
+                    <hr />
+                    <h3>Characterizing the Atmosphere of LTT 9779 b</h3>
+                    <p><em>Graduate research project</em></p>
+                    <p>
+                        LTT 9779 b is a rare ultrahot Neptune that has retained a substantial atmosphere despite residing in the hot Neptune desert. I led the analysis of a panchromatic transmission spectrum spanning 0.63&ndash;5.165 &micro;m using JWST/NIRISS and NIRSpec observations.
+                    </p>
+                    <p>
+                        Using atmospheric retrievals and cloud modeling, I investigate the composition, temperature, and cloud properties of this planet's atmosphere. The spectrum exhibits muted features, and the analysis reveals degeneracies between atmospheric temperature, metallicity, and cloud properties.
+                    </p>
+                    <p>
+                        This work is the focus of my first-author manuscript, <em>Cool, Cloudy Nights on an Ultrahot Neptune: A Panchromatic NIRISS/NIRSpec Transmission Spectrum of LTT 9779 b</em>, currently in revision following peer review at <em>The Astronomical Journal</em>. I have also contributed to three related studies of the planet. This project was partially supported by a 2025&ndash;2026 New Mexico Space Grant Graduate Research Fellowship.
+                    </p>
+                    <ul>
+                        <li><a href="#publications">Related publications</a></li>
+                        <li><a href="https://doi.org/10.5281/zenodo.21142215" target="_blank" rel="noopener noreferrer">Exoplanets 6 conference poster</a></li>
+                        <li><a href="https://docs.google.com/presentation/d/1q5cJXrZZ0vuG1xCt5JOqwOceAeSucx0U6EGyDCZm4uU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">2026 New Mexico Symposium presentation</a></li>
+                    </ul>
 
-					<!-- This is the footer that appears at the bottom of the page -->
-					<footer id="footer">
-						<!-- 	You can change "Untitled" to your name to show everyone that
-							this is your work.
-						-->
-						<p class="copyright">&copy; Sarah Stamer. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-					</footer>
+                    <hr />
+                    <h3>Connecting M Dwarfs and Their Planets with Machine Learning</h3>
+                    <p><em>Exploratory dissertation research</em></p>
+                    <p>
+                        I am also exploring the use of machine learning to improve and expand elemental abundance measurements of M-dwarf stars. The goal is to build a homogeneous stellar abundance catalog and investigate whether rocky planets orbiting M dwarfs reflect the compositions of their host stars.
+                    </p>
 
-			</div>
+                    <hr />
+                    <h3>Previous Research</h3>
+                    <p>
+                        <strong>Atmospheric Modeling of Post-Habitable Exoplanets</strong><br />
+                        At the University of Arizona's Lunar and Planetary Laboratory, I used Venus as an atmospheric analog and conducted retrievals to explore what observations from the proposed Habitable Worlds Observatory could reveal about Venus-like exoplanets.
+                    </p>
+                    <p>
+                        <strong>Compositional Links Between Rocky Exoplanets and Their Host Stars</strong><br />
+                        During a 2022 NSF Research Experience for Undergraduates at UNM, I developed software to calculate stellar and planetary compositional mass fractions and investigate relationships between rocky planets and their host stars. <a href="https://github.com/sstamer23/2022unmreu" target="_blank" rel="noopener noreferrer">Project code</a>.
+                    </p>
+                    <p>
+                        <strong>Astronomy Education and Science Literacy</strong><br />
+                        My undergraduate research investigated student reasoning in astrobiology, automated assessment of student writing, and the use of machine learning to identify science misinformation. My <a href="https://repository.arizona.edu/handle/10150/672924" target="_blank" rel="noopener noreferrer">undergraduate honors thesis</a> compared student reasoning with expert reasoning in an astrobiology course.
+                    </p>
+                </article>
 
-			<!--	This is the background image of the site.
-				All configuration of the background is done with CSS.
-				Look in the file assets/css/main.css and search for "#bg" to
-				see how this element is styled. Look for comments pointing 
-				to where you can set a new background image.
-			-->
-			<div id="bg"></div>
+                <!-- Publications -->
+                <article id="publications">
+                    <h2 class="major">Publications</h2>
+                    <p>
+                        Full publication lists:
+                        <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Stamer%2C%20Sarah%22%20year%3A2020-&amp;sort=date%20desc%2C%20bibcode%20desc&amp;p_=0" target="_blank" rel="noopener noreferrer">NASA ADS</a> |
+                        <a href="https://scholar.google.com/citations?user=FFGsrKsAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                    </p>
 
-			<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+                    <h3>Manuscripts and Preprints</h3>
+                    <p>
+                        <strong>Stamer, S.</strong>, Dragomir, D., et al.
+                        <em>Cool, Cloudy Nights on an Ultrahot Neptune: A Panchromatic NIRISS/NIRSpec Transmission Spectrum of LTT 9779 b.</em><br />
+                        In revision at <em>The Astronomical Journal</em>.
+                    </p>
 
-	</body>
+                    <h3>Refereed Journal Articles</h3>
+                    <p>
+                        Brande, J., Crossfield, I. J. M., Ashtari, R., et al. (including <strong>Stamer, S.</strong>), 2027.
+                        <em>Carbon dioxide and evidence for water in the hottest known exo-Neptune.</em><br />
+                        Accepted to <em>The Astronomical Journal</em>.
+                    </p>
+                    <p>
+                        Saha, S., Jenkins, J. S., Brande, J., et al. (including <strong>Stamer, S.</strong>), 2026.
+                        <a href="https://doi.org/10.3847/2041-8213/ae82ed" target="_blank" rel="noopener noreferrer"><em>Glossy Silicate Clouds on the Scorched Dayside of LTT9779b.</em></a><br />
+                        <em>ApJL</em>, 1005, L79.
+                    </p>
+                    <p>
+                        Ashtari, R., Collins, S., Splinter, J., et al. (including <strong>Stamer, S.</strong>), 2026.
+                        <a href="https://doi.org/10.3847/1538-3881/ae4494" target="_blank" rel="noopener noreferrer"><em>Heat Reveals What Clouds Conceal: Global Carbon &amp; Longitudinally Asymmetric Chemistry on LTT 9779 b.</em></a><br />
+                        <em>AJ</em>, 171, 215.
+                    </p>
+                    <p>
+                        Impey, C., Wenger, M., Garuda, N., Golchin, S., and <strong>Stamer, S.</strong>, 2025.
+                        <a href="https://doi.org/10.1007/s40593-024-00453-7" target="_blank" rel="noopener noreferrer"><em>Using Large Language Models for Automated Grading of Student Writing about Science.</em></a><br />
+                        <em>IJAIED</em>, 35, 1825&ndash;1859.
+                    </p>
+
+                    <h3>Conference Proceedings</h3>
+                    <p>
+                        Impey, C., Wenger, M., Garuda, N., Golchin, S., and <strong>Stamer, S.</strong>, 2026.
+                        <a href="https://doi.org/10.32374/AEJ.AECON.2025.173aertm" target="_blank" rel="noopener noreferrer"><em>Automated Grading of Student Writing About Astronomy.</em></a><br />
+                        <em>Astronomy Education Journal</em>, AstroEdu Conference 2025 Special Issue.
+                    </p>
+                    <p>
+                        Impey, C., Wenger, M., Golchin, S., Garuda, N., <strong>Stamer, S.</strong>, and Buxner, S., 2025.
+                        <a href="https://aspbooks.org/custom/publications/paper/539-0165.html" target="_blank" rel="noopener noreferrer"><em>Using Large Language Models to Assess Student Writing Assignments.</em></a><br />
+                        <em>ASP Conference Series</em>, 539, 165.
+                    </p>
+                    <p>
+                        Wenger, M., Impey, C., Garuda, N., Danehy, A., Golchin, S., and <strong>Stamer, S.</strong>, 2025.
+                        <a href="https://aspbooks.org/a/volumes/article_details/?paper_id=41258" target="_blank" rel="noopener noreferrer"><em>Fine Tuning Large Language Models to Identify Science Misinformation.</em></a><br />
+                        <em>ASP Conference Series</em>, 539, 280.
+                    </p>
+
+                    <h3>Selected Talks and Posters</h3>
+                    <ul>
+                        <li><a href="https://docs.google.com/presentation/d/1q5cJXrZZ0vuG1xCt5JOqwOceAeSucx0U6EGyDCZm4uU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">42nd Annual New Mexico Symposium</a> &mdash; contributed talk, November 2026</li>
+                        <li><a href="https://docs.google.com/presentation/d/1Ra6QO80-Wh30bncQPH_FaZ0_t1i5UUW_nXJsU9a8pgQ/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Emerging Researchers in Exoplanet Science Symposium XI</a> &mdash; contributed talk, July 2026</li>
+                        <li><a href="https://doi.org/10.5281/zenodo.21142215" target="_blank" rel="noopener noreferrer">Exoplanets 6</a> &mdash; poster, June 2026</li>
+                        <li><a href="https://youtu.be/tYRT860KOXw" target="_blank" rel="noopener noreferrer">247th Meeting of the American Astronomical Society</a> &mdash; contributed talk, January 2026</li>
+                    </ul>
+                    <p>See my <a href="Sarah_Stamer_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a> for the full list of selected conference presentations.</p>
+                </article>
+
+                <!-- Teaching, Service, and Outreach -->
+                <article id="outreach">
+                    <h2 class="major" style="max-width:100%; letter-spacing:0.2em;">Outreach &amp; Teaching</h2>
+                    <span class="image main"><img src="images/pic03.jpg" alt="" /></span>
+
+                    <h3>Teaching</h3>
+                    <p>
+                        From 2024 to 2026, I served as a graduate teaching assistant for Introductory Astronomy Lab (three semesters) and Physics of Music (one semester) at UNM. I strive to create a supportive learning environment where students feel comfortable asking questions, exploring ideas, and developing confidence in scientific problem-solving.
+                    </p>
+                    <p>
+                        In recognition of my teaching, I received the <strong>2025&ndash;2026 William G. Larsen, PhD, Memorial Award for Best Teaching Assistant</strong>.
+                    </p>
+
+                    <h3>Public Outreach</h3>
+                    <p>
+                        I volunteer as a telescope operator at the UNM Campus Observatory's Friday night open houses and serve on the organizing team for Astronomy on Tap ABQ, where I primarily manage social media and help promote public astronomy events.
+                    </p>
+                    <p>
+                        I also enjoy sharing my research and experiences in STEM through outreach talks and have judged high school and undergraduate research projects. In March 2025, I was invited by the Astronaut Scholarship Foundation to speak at Space Center Houston as part of its Women's History Month Speaker Series.
+                    </p>
+
+                    <h3>Leadership and Service</h3>
+                    <p>
+                        I serve as Co-President of the UNM Physics and Astronomy Graduate Student Association for the 2026&ndash;2027 academic year and have held leadership roles in Women in Physics, Astronomy, and Optics (WiPAO), including Meeting Manager and Chief of Communications and Web.
+                    </p>
+                    <p>
+                        Through these roles, I work to foster an inclusive, supportive department and strengthen communication and community among graduate students.
+                    </p>
+                </article>
+
+                <!-- Contact -->
+                <article id="contact">
+                    <h2 class="major">Contact</h2>
+                    <p>
+                        <strong>Email:</strong> <a href="mailto:sstamer@unm.edu">sstamer@unm.edu</a><br />
+                        Department of Physics &amp; Astronomy<br />
+                        University of New Mexico
+                    </p>
+                    <p>
+                        <a href="Sarah_Stamer_CV.pdf" target="_blank" rel="noopener noreferrer">Curriculum Vitae (PDF)</a><br />
+                        <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Stamer%2C%20Sarah%22%20year%3A2020-&amp;sort=date%20desc%2C%20bibcode%20desc&amp;p_=0" target="_blank" rel="noopener noreferrer">NASA ADS</a> |
+                        <a href="https://scholar.google.com/citations?user=FFGsrKsAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                    </p>
+                    <ul class="icons">
+                        <li><a href="https://www.linkedin.com/in/sarah-stamer/" class="icon fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+                        <li><a href="https://www.instagram.com/sci_perc/" class="icon fa-instagram" aria-label="Instagram"><span class="label">Instagram</span></a></li>
+                        <li><a href="https://github.com/sstamer23" class="icon fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+                    </ul>
+                </article>
+
+            </main>
+
+            <footer id="footer">
+                <p class="copyright">&copy; Sarah Stamer. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+            </footer>
+        </div>
+
+        <div id="bg"></div>
+
+        <!-- Existing Dimension template scripts -->
+        <script src="assets/js/jquery.min.js"></script>
+        <script src="assets/js/browser.min.js"></script>
+        <script src="assets/js/breakpoints.min.js"></script>
+        <script src="assets/js/util.js"></script>
+        <script src="assets/js/main.js"></script>
+    </body>
 </html>
-
-
-
-
-
-
-
-
-
